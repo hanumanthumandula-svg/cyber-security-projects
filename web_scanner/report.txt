@@ -1,0 +1,34 @@
+TITLE: Web Application Vulnerability Scanner
+
+OBJECTIVE:
+To develop a tool that detects common web vulnerabilities such as Cross-Site Scripting (XSS) and SQL Injection.
+
+INTRODUCTION:
+Web applications are one of the most targeted systems in cybersecurity. Attackers exploit vulnerabilities to gain unauthorized access or execute malicious scripts.
+
+ABSTRACT:
+This project implements a web vulnerability scanner using Python and Flask. The system injects predefined payloads into web applications and analyzes responses to detect vulnerabilities.
+
+METHODOLOGY:
+1. User inputs target URL
+2. Payloads are injected into query parameters
+3. Server responses are analyzed
+4. Vulnerabilities are identified
+5. Results are logged
+
+TOOLS USED:
+- Python
+- Flask
+- Requests
+- Kali Linux
+
+RESULTS:
+The scanner successfully identified basic XSS and SQL Injection vulnerabilities in test environments.
+
+CONCLUSION:
+The project demonstrates real-world vulnerability scanning techniques and improves understanding of web security.
+
+FUTURE ENHANCEMENTS:
+- Add CSRF detection
+- Implement crawler for deep scanning
+- Add severity scoring system
