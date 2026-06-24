@@ -26,4 +26,4 @@ This repository contains 15 hands-on cybersecurity projects covering:
 - CTI Dashboard
 
 ## Author
-Your Name
+Your Name: Hanumanthu Mandula
